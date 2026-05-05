@@ -1,5 +1,6 @@
 # Wall Street Analyst – Automated Equity Research Reports
-
+# [ticker-master-alpha.vercel.app
+](https://ticker-master-alpha.vercel.app)
 **Generate professional-grade Initiation of Coverage reports for any US-listed stock ticker in 3–8 minutes — powered by real SEC filings, earnings transcripts, and financial APIs.**
 
 ##  Goal & Vision
